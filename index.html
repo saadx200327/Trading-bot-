@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Market Bias Scanner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <!-- Ticker items will be injected by JS -->
+      </div>
+    </div>
+    <h1>Market Bias Scanner</h1>
+    <p class="subtitle">Type conditions. Get an answer: bull, bear, breakout, breakdown, or indecisive.</p>
+  </header>
+
+  <main>
+    <section class="search-card">
+      <div class="form-row">
+        <label>RSI</label>
+        <select id="rsi"></select>
+      </div>
+      <div class="form-row">
+        <label>MACD</label>
+        <select id="macd"></select>
+      </div>
+      <div class="form-row">
+        <label>Stochastic</label>
+        <select id="stoch"></select>
+      </div>
+      <div class="form-row">
+        <label>VWAP</label>
+        <select id="vwap"></select>
+      </div>
+      <div class="form-row">
+        <label>Candle</label>
+        <select id="candle"></select>
+      </div>
+      <div class="form-row">
+        <label>Volume</label>
+        <select id="volume"></select>
+      </div>
+      <div class="form-row">
+        <label>Price Proximity</label>
+        <select id="price"></select>
+      </div>
+      <button id="checkBtn">Check Conditions</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div id="badge" class="badge">—</div>
+      <div class="scores">
+        <div><strong>BullScore:</strong> <span id="bullScore">0</span></div>
+        <div><strong>BearScore:</strong> <span id="bearScore">0</span></div>
+        <div><strong>Confidence:</strong> <span id="confidence">Low</span></div>
+      </div>
+      <div class="explain">
+        <h3>Why?</h3>
+        <ul id="notes"></ul>
+      </div>
+      <div class="code">
+        <strong>Code:</strong> <span id="code"></span>
+      </div>
+    </section>
+
+    <section class="history">
+      <h2>Recent Checks</h2>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for fast decisioning. Drop this folder on GitHub Pages.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
